@@ -1,0 +1,198 @@
+{
+  "count_comparison": {
+    "3": {
+      "avg_response_time": 1145.91,
+      "avg_relevance": 100.0,
+      "query_results": [
+        {
+          "query": "python",
+          "suggestions_count": 3,
+          "unique_count": 3,
+          "relevance_score": 100.0,
+          "response_time": 1225.28
+        },
+        {
+          "query": "как приготовить",
+          "suggestions_count": 3,
+          "unique_count": 3,
+          "relevance_score": 100.0,
+          "response_time": 1149.19
+        },
+        {
+          "query": "машинное обучение",
+          "suggestions_count": 3,
+          "unique_count": 3,
+          "relevance_score": 100.0,
+          "response_time": 1063.27
+        }
+      ]
+    },
+    "5": {
+      "avg_response_time": 1696.7,
+      "avg_relevance": 100.0,
+      "query_results": [
+        {
+          "query": "python",
+          "suggestions_count": 5,
+          "unique_count": 5,
+          "relevance_score": 100.0,
+          "response_time": 1211.56
+        },
+        {
+          "query": "как приготовить",
+          "suggestions_count": 5,
+          "unique_count": 5,
+          "relevance_score": 100.0,
+          "response_time": 1839.28
+        },
+        {
+          "query": "машинное обучение",
+          "suggestions_count": 5,
+          "unique_count": 5,
+          "relevance_score": 100.0,
+          "response_time": 2039.26
+        }
+      ]
+    },
+    "7": {
+      "avg_response_time": 1813.95,
+      "avg_relevance": 100.0,
+      "query_results": [
+        {
+          "query": "python",
+          "suggestions_count": 7,
+          "unique_count": 7,
+          "relevance_score": 100.0,
+          "response_time": 1316.95
+        },
+        {
+          "query": "как приготовить",
+          "suggestions_count": 6,
+          "unique_count": 6,
+          "relevance_score": 100.0,
+          "response_time": 1938.17
+        },
+        {
+          "query": "машинное обучение",
+          "suggestions_count": 4,
+          "unique_count": 4,
+          "relevance_score": 100.0,
+          "response_time": 2186.75
+        }
+      ]
+    },
+    "10": {
+      "avg_response_time": 1663.83,
+      "avg_relevance": 100.0,
+      "query_results": [
+        {
+          "query": "python",
+          "suggestions_count": 9,
+          "unique_count": 9,
+          "relevance_score": 100.0,
+          "response_time": 1548.75
+        },
+        {
+          "query": "как приготовить",
+          "suggestions_count": 5,
+          "unique_count": 5,
+          "relevance_score": 100.0,
+          "response_time": 2029.25
+        },
+        {
+          "query": "машинное обучение",
+          "suggestions_count": 6,
+          "unique_count": 6,
+          "relevance_score": 100.0,
+          "response_time": 1413.51
+        }
+      ]
+    }
+  },
+  "edge_cases": [
+    {
+      "query": "а",
+      "description": "Одна буква",
+      "suggestions_count": 0,
+      "response_time": 0.0,
+      "success": false
+    },
+    {
+      "query": "ко",
+      "description": "Две буквы",
+      "suggestions_count": 5,
+      "response_time": 1592.11,
+      "success": true
+    },
+    {
+      "query": "python-",
+      "description": "С дефисом",
+      "suggestions_count": 5,
+      "response_time": 1383.57,
+      "success": true
+    },
+    {
+      "query": "c++",
+      "description": "С плюсами",
+      "suggestions_count": 5,
+      "response_time": 1701.94,
+      "success": true
+    },
+    {
+      "query": "что?",
+      "description": "С вопросом",
+      "suggestions_count": 5,
+      "response_time": 1180.97,
+      "success": true
+    },
+    {
+      "query": "2024",
+      "description": "Только цифры",
+      "suggestions_count": 5,
+      "response_time": 849.98,
+      "success": true
+    },
+    {
+      "query": "python 3",
+      "description": "С числом",
+      "suggestions_count": 5,
+      "response_time": 1049.49,
+      "success": true
+    },
+    {
+      "query": "hello мир",
+      "description": "Смешанные языки",
+      "suggestions_count": 5,
+      "response_time": 1143.09,
+      "success": true
+    },
+    {
+      "query": "как правильно приготовить вкусную домашнюю пиццу с сыром",
+      "description": "Длинный запрос",
+      "suggestions_count": 0,
+      "response_time": 1790.57,
+      "success": false
+    },
+    {
+      "query": "python python",
+      "description": "Повторы",
+      "suggestions_count": 5,
+      "response_time": 837.13,
+      "success": true
+    },
+    {
+      "query": "   ",
+      "description": "Только пробелы",
+      "suggestions_count": 0,
+      "response_time": 0.0,
+      "success": false
+    },
+    {
+      "query": "",
+      "description": "Пустой запрос",
+      "suggestions_count": 0,
+      "response_time": 0.0,
+      "success": false
+    }
+  ]
+}
